@@ -4,6 +4,6 @@
   * [Run](./Run)
   * [Vignette](./Vignette)
 * [Authors](./Authors)
-* [Acknowledgements](./Acknowledgements)
+* [Acknowledgements](./Acknowledgments)
 * [License](./License)
 * [Citation](./Citation)
