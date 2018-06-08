@@ -1,1 +1,1 @@
-For more information on running RERConverge, please see the full documentation ([Link to R documentation](vignettes/WalkThroughBinaryVignetteWynn.pdf "pdf")) and R vignettes. ***(Link to R vignettes)***
+For more information on running RERConverge, please see the full documentation ([Link to R documentation](walk.pdf "pdf")) and R vignettes. ***(Link to R vignettes)***
